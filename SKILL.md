@@ -691,7 +691,7 @@ it stays that way — resist wrapping them in a base class or a registry.
 
 ### Reading the repo from a laptop over SSH
 
-The repo lives on the server (`~/services/ntu-cool-announcements-skill/`). To
+The repo lives on the server (`~/orca/projects/ntu-cool-cli/`). To
 edit it from a Windows laptop, use VS Code's Remote-SSH against the server and
 `File → Open Folder` with the absolute server path; the integrated terminal is
 the server's own shell, so `python3 scripts/ntu_fetch.py --probe` runs against
